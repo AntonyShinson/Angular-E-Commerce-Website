@@ -1,0 +1,12 @@
+.home-img{
+    height:94vh;
+    object-fit: cover;
+}
+
+.carousel {
+  background:white;
+}
+
+.carousel-item{
+  height:93.5vh;
+}
